@@ -1,3 +1,5 @@
+The original library with the information beflow can be found [on github](https://github.com/espressif/esp-h264-component).
+
 ## Term
 
 | Term Abbr  | Full Name               | Description                                                                             |
