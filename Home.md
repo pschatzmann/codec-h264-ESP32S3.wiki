@@ -1,1 +1,1 @@
-- [Further Information](https://github.com/pschatzmann/ESP32S3-h264/wiki/Information)
+- [Reference Information](https://github.com/pschatzmann/ESP32S3-h264/wiki/Information)
