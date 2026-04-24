@@ -4,7 +4,7 @@ This procject provide two allocator classes:
 
 The default allcoator is defined in [H264Config.h](https://github.com/pschatzmann/codec-h264-ESP32S3/blob/main/src/H264Config.h).
 
-Alterntively you can indicate the allocator as template paramter:
+You can also indicate the allocator as template paramter:
 
 ```C++
 H264Encoder<PSRAMAllocatorH264<uint8_t>> encoder;
