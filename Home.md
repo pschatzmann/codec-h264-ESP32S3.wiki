@@ -1,2 +1,2 @@
-- [Reference Information](https://github.com/pschatzmann/codec-h264-ESP32S3/wiki/Information)
+- [Reference Information](wiki/Information)
 - [Using Allocators](wiki/Allocators)
