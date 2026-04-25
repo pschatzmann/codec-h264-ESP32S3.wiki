@@ -1,4 +1,4 @@
-This procject provide two allocator classes:
+This project provides two allocator classes:
 - [PSRAMAllocatorH264](https://pschatzmann.github.io/codec-h264-ESP32S3/classesp__h264_1_1PSRAMAllocatorH264.html)
 - [RAMAllocatorH264](https://pschatzmann.github.io/codec-h264-ESP32S3/classesp__h264_1_1RAMAllocatorH264.html)
 
